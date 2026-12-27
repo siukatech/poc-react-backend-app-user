@@ -147,6 +147,10 @@ app:
 #  api:
 ##    my-user-info: /v1/protected/my/user-info
 #    my-key-info: /v1/protected/my/key-info
+  encryption:
+#    algorithm: PLAINTEXT
+    algorithm: AES_CBC
+#    algorithm: AES_GCM
 
 
 logging:
